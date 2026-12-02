@@ -1,0 +1,17 @@
+{
+  "name": "personal-hisab-pro",
+  "version": "2.0.0",
+  "description": "Personal Hisab Pro - Multi-Account, Member Installments, Expenses, Excel/PDF Reports, PIN Lock & Google Drive Backup Android App",
+  "main": "www/index.html",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
